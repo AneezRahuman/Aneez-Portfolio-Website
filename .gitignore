@@ -1,0 +1,30 @@
+# macOS system files
+.DS_Store
+._*
+Thumbs.db
+
+# Editor / local tooling
+.vscode/
+.idea/
+
+# Local reference & design assets (not needed on live site)
+reference/
+
+# Convenience symlink (site uses assets/... directly)
+/videos
+
+# Large unused raw camera photo
+assets/images/SKW08354.JPG
+
+# Uncompressed originals & replaced backups (live site uses assets/Compressed/)
+assets/videos/MediaCon_2.mp4
+assets/videos/Tech Unleashed.mp4
+assets/videos/permute.mp4
+assets/videos/ww_02.mp4
+assets/videos/ww_01.mp4
+assets/videos/showreel.mp4
+assets/videos/hero-flow.mp4
+assets/videos/new hero animation.mp4
+assets/new_videos/video_02_out.mp4
+assets/new_videos/video_03_out_01.mp4
+assets/new_videos/ww_01.mp4
